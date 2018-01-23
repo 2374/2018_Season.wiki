@@ -56,6 +56,8 @@ Auto Modes
 
       turnToAngle(0)
 
+      switchDelivery
+
    else
 
       turnToAngle(-35)
@@ -63,3 +65,5 @@ Auto Modes
       driveToInch(134)
 
       turnToAngle(0)
+
+      switchDelivery
