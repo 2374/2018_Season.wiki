@@ -14,6 +14,8 @@ Auto Modes
 
       driveWithUltrasonic
 
+      EjectorUp
+
       switchDelivery
 
    else
@@ -30,6 +32,8 @@ Auto Modes
       driveToInch(138)
 
       turnToAngle(90)
+
+      EjectorUp
 
       switchDelivery
 
@@ -56,6 +60,8 @@ Auto Modes
 
       turnToAngle(0)
 
+      EjectorUp
+
       switchDelivery
 
    else
@@ -65,5 +71,7 @@ Auto Modes
       driveToInch(134)
 
       turnToAngle(0)
+
+      EjectorUp
 
       switchDelivery
